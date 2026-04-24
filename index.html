@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toka Alarki | Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+<!-- ===== Header ===== -->
+<header>
+  <nav class="navbar">
+    <button id="themeToggle" class="theme-btn">🌙</button> 
+    
+
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#github">GitHub</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+   
+  </nav>
+</header>
+
+<main>
+
+<!-- ===== Hero Section ===== -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Hello, I'm Toka 👋</h1>
+    <p class="hero-subtitle">
+      Software Engineering Student | Front-End Developer
+    </p>
+
+    
+  </div>
+</section>
+
+<!-- ===== About ===== -->
+<section id="about" class="section">
+  <p id="welcomeMessage" class="welcome-message">Welcome to my portfolio!</p>
+
+  <h2>About Me</h2>
+
+  <img src="assets/images/photo.jpeg" class="profile-img" />
+
+  <p class="about-text">
+    I am a junior Software Engineering student at KFUPM with a strong
+    foundation in programming and problem-solving. I enjoy building
+    responsive and user-friendly web applications.
+  </p>
+
+  <p id="moreText" class="more-text hidden">
+    I am passionate about continuous learning and creating impactful
+    digital experiences. I enjoy working in teams and solving real-world problems.
+  </p>
+
+  <button id="showMoreBtn" class="small-btn">Show More</button>
+
+  <!-- Visitor Name -->
+  <div class="visitor-box">
+    <label>Enter your name:</label>
+    <input type="text" id="visitorName" placeholder="Your name" />
+    <button id="saveNameBtn" class="small-btn">Save Name</button>
+  </div>
+</section>
+
+<!-- ===== Skills ===== -->
+<section id="skills" class="section">
+  <h2>Skills</h2>
+
+  <div class="skills-grid">
+    <div class="skill-card">Python, Java</div>
+    <div class="skill-card">HTML, CSS, JavaScript</div>
+    <div class="skill-card">UI Design</div>
+    <div class="skill-card">Problem Solving</div>
+  </div>
+</section>
+
+<!-- ===== Projects ===== -->
+<section id="projects" class="section">
+  <h2>Projects</h2>
+
+  <!-- Filter -->
+  <div class="filter-buttons">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="java">Java</button>
+    <button class="filter-btn" data-filter="web">Web</button>
+  </div>
+
+  <!-- Sort -->
+  <select id="sortProjects">
+    <option value="default">Sort</option>
+    <option value="az">A-Z</option>
+    <option value="za">Z-A</option>
+  </select>
+
+  <!-- Projects -->
+  <div class="projects-grid" id="projectsGrid">
+
+    <div class="project-card" data-category="java" data-title="Pentomino">
+      <h3>Pentomino Game</h3>
+      <p>JavaFX puzzle game.</p>
+    </div>
+
+    <div class="project-card" data-category="web" data-title="Saudi Brands">
+      <h3>Saudi Brands Platform</h3>
+      <p>Full-stack web project.</p>
+    </div>
+
+  </div>
+
+  <p id="emptyMessage" class="empty-message">No projects found</p>
+</section>
+
+<!-- ===== GitHub ===== -->
+<section id="github" class="section">
+  <h2>GitHub Projects</h2>
+
+  <p id="githubStatus">Loading...</p>
+  <div id="githubRepos" class="github-grid"></div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section id="contact" class="section">
+  <h2>Contact Me</h2>
+
+  <form id="contactForm" class="contact-form">
+    <input type="text" id="name" placeholder="Name" />
+    <input type="email" id="email" placeholder="Email" />
+    <textarea id="message" placeholder="Message"></textarea>
+
+    <button type="submit">Send</button>
+    <p id="formMessage"></p>
+  </form>
+</section>
+
+</main>
+
+<!-- ===== Footer ===== -->
+<footer>
+  <p>© 2026 Toka Alarki</p>
+
+  <div class="footer-links">
+    <a href="https://github.com/toka-eng" target="_blank">GitHub</a>
+    <a href="mailto:alarkyu@gmail.com">Email</a>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button id="backToTopBtn" class="back-to-top">↑</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
